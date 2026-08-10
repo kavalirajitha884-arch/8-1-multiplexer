@@ -1,0 +1,1 @@
+iverilog -o mux_8to1_sim src/mux_8to1.v testbench/mux_8to1_tb.v
